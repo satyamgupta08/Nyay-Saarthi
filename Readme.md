@@ -47,7 +47,7 @@ This application allows users to upload legal documents and receive simplified s
 
 1. Clone the repository:
    bash
-   git clone https://github.com/parrth20/nyay-saarthi.git
+   git clone https://github.com/satyamgupta08/nyay-saarthi.git
    cd nyay-saarthi
    
 
